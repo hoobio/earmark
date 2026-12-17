@@ -6,7 +6,7 @@ Avalonia / .NET 10 desktop app for Windows that routes individual applications t
 
 ```
 Earmark.slnx                  # solution
-global.json                   # pins SDK to 10.0.x
+global.json                   # pins SDK to 11.0.x
 Directory.Build.props         # central MSBuild settings + version stamping
 Directory.Packages.props      # central package versions (CPM)
 version.txt                   # app version source of truth (release-please owns it)

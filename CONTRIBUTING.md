@@ -7,7 +7,7 @@ Thanks for your interest in contributing! This guide will help you get started.
 ### Prerequisites
 
 - **Windows 10 (19041+)** or **Windows 11** (Win11 22000+ for the modern audio policy interface)
-- **[.NET 10 SDK](https://dot.net)** (the repo pins the SDK via `global.json`)
+- **[.NET 11 SDK](https://dot.net)** (the repo pins the SDK via `global.json`)
 - **[Visual Studio 2022](https://visualstudio.microsoft.com/)** or **[VS Code](https://code.visualstudio.com/)** with the C# Dev Kit
 
 ### Building
