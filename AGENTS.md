@@ -1,12 +1,12 @@
 # Earmark - per-app audio routing
 
-Avalonia / .NET 10 desktop app for Windows that routes individual applications to specific audio endpoints using regex rules. Like Volume Mixer's per-app default device, but pattern-driven. Repo: [hoobio/earmark](https://github.com/hoobio/earmark).
+Avalonia / .NET 11 desktop app for Windows that routes individual applications to specific audio endpoints using regex rules. Like Volume Mixer's per-app default device, but pattern-driven. Repo: [hoobio/earmark](https://github.com/hoobio/earmark).
 
 ## Layout
 
 ```
 Earmark.slnx                  # solution
-global.json                   # pins SDK to 10.0.x
+global.json                   # pins SDK to 11.0.x
 Directory.Build.props         # central MSBuild settings + version stamping
 Directory.Packages.props      # central package versions (CPM)
 version.txt                   # app version source of truth (release-please owns it)
@@ -16,7 +16,7 @@ scripts/                      # Build-DesktopMsix, Publish-EarmarkDesktop, New-M
 .github/workflows/            # build.yaml (build, package, release, Store) + pr-title-check.yaml
 
 src/
-  Earmark.Core/               # net10.0: models, rule matcher, persistence, settings model, update check
+  Earmark.Core/               # net11.0: models, rule matcher, persistence, settings model, update check
   Earmark.Audio/              # Core Audio interop, NAudio, Wave Link client, and the Routing engine (RoutingApplier, EndpointWriter)
   Earmark.Desktop/            # the single Avalonia head: shell, pages, view-models, tray, Quick Controls, watchdog
 tests/
@@ -36,7 +36,7 @@ The running app holds file handles on its own DLLs, so incremental builds fail w
 set -o pipefail
 taskkill //F //IM Earmark.exe >/dev/null 2>&1; sleep 1
 dotnet build src/Earmark.Desktop/Earmark.Desktop.csproj -c Debug -p:Platform=x64 2>&1 | tail -10 \
-  && { EXE="src/Earmark.Desktop/bin/x64/Debug/net10.0-windows10.0.26100.0/win-x64/Earmark.exe"; \
+  && { EXE="src/Earmark.Desktop/bin/x64/Debug/net11.0-windows10.0.26100.0/win-x64/Earmark.exe"; \
        nohup "$EXE" --no-activate --monitor=rightmost >/dev/null 2>&1 & disown; sleep 4; \
        ls -t /c/Users/AlexHoogeveen-Hill/AppData/Local/Earmark/Dev/logs/*.log | head -1 | xargs head -20; }
 ```

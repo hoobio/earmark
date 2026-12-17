@@ -73,7 +73,7 @@ No external CLIs, no service install, no admin rights.
 git clone https://github.com/hoobio/earmark.git
 cd earmark
 dotnet build src/Earmark.Desktop/Earmark.Desktop.csproj -c Debug -p:Platform=x64
-.\src\Earmark.Desktop\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\Earmark.exe
+.\src\Earmark.Desktop\bin\x64\Debug\net11.0-windows10.0.26100.0\win-x64\Earmark.exe
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full inner-loop pattern (the app holds open file handles on its own DLLs, so you must kill before rebuilding).
