@@ -34,7 +34,7 @@ The app holds open file handles on its own DLLs while running, so incremental bu
 taskkill //F //IM Earmark.exe 2>&1 | head -2
 sleep 1
 dotnet build src/Earmark.Desktop/Earmark.Desktop.csproj -c Debug -p:Platform=x64 --no-restore
-EXE="src/Earmark.Desktop/bin/x64/Debug/net10.0-windows10.0.26100.0/win-x64/Earmark.exe"
+EXE="src/Earmark.Desktop/bin/x64/Debug/net11.0-windows10.0.26100.0/win-x64/Earmark.exe"
 nohup "$EXE" >/dev/null 2>&1 & disown
 ```
 
