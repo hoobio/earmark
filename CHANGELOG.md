@@ -1,5 +1,44 @@
 # Changelog
 
+## [2.1.3](https://github.com/hoobio/earmark/compare/v2.1.2...v2.1.3) (2026-12-23)
+
+
+### Documentation
+
+* remove CLAUDE.md, Claude Code reads AGENTS.md directly ([#102](https://github.com/hoobio/earmark/issues/102)) ([5ac5826](https://github.com/hoobio/earmark/commit/5ac5826dcfd00bb6b1851c52d8c09ff8514b2e83))
+
+
+### Miscellaneous Chores
+
+* **deps:** update actions/setup-dotnet digest to 0f4a354 ([#104](https://github.com/hoobio/earmark/issues/104)) ([cd4b446](https://github.com/hoobio/earmark/commit/cd4b446ad580025ec9b71b1b02de9c2737fc6581))
+* **deps:** update all non-major dependencies ([#105](https://github.com/hoobio/earmark/issues/105)) ([945a8c2](https://github.com/hoobio/earmark/commit/945a8c2a4dcf2d8858dd8f2c2aa31b2211e3c3e4))
+* **deps:** update all non-major dependencies ([#120](https://github.com/hoobio/earmark/issues/120)) ([0a0815d](https://github.com/hoobio/earmark/commit/0a0815d2d143e5f83cbfa5e8499b1ad456767c8d))
+* **deps:** update avalonia monorepo to 12.1.5 ([#103](https://github.com/hoobio/earmark/issues/103)) ([15601f9](https://github.com/hoobio/earmark/commit/15601f98d4098eaf273ef714f6aeb6074e844e05))
+* **deps:** update avalonia monorepo to 12.1.6 ([#107](https://github.com/hoobio/earmark/issues/107)) ([69b4feb](https://github.com/hoobio/earmark/commit/69b4feb0f346fcd4822240e25fa9999f667a9fdc))
+* **deps:** update avalonia monorepo to 12.2.1 ([#112](https://github.com/hoobio/earmark/issues/112)) ([7790087](https://github.com/hoobio/earmark/commit/77900875918bd2233acf54eee40168c1827ffa80))
+* **deps:** update avalonia monorepo to 12.2.2 ([#117](https://github.com/hoobio/earmark/issues/117)) ([adf0017](https://github.com/hoobio/earmark/commit/adf0017e2edd7dc0b7c80cd2113e4c056804a2da))
+* **deps:** update azure/login digest to dd104cc ([#122](https://github.com/hoobio/earmark/issues/122)) ([63600d8](https://github.com/hoobio/earmark/commit/63600d8245948ea540aae7c798fef7780e41a35a))
+* **deps:** update dependency microsoft.net.test.sdk to 18.11.1 ([#110](https://github.com/hoobio/earmark/issues/110)) ([3a8fa40](https://github.com/hoobio/earmark/commit/3a8fa4042a44f5ad436a8dbe9a4adfb1f7d76612))
+* **deps:** update dependency microsoft.net.test.sdk to 18.12.0 ([#111](https://github.com/hoobio/earmark/issues/111)) ([bdd4297](https://github.com/hoobio/earmark/commit/bdd42979c7065b536d757541d0cbf74d8e697582))
+* **deps:** update dependency microsoft.net.test.sdk to 18.13.0 ([#116](https://github.com/hoobio/earmark/issues/116)) ([a6ed4f4](https://github.com/hoobio/earmark/commit/a6ed4f4f25c044edf375650797d1ac383db881c7))
+* **deps:** update dependency microsoft.windows.sdk.buildtools to 10.0.28000.2957 ([#100](https://github.com/hoobio/earmark/issues/100)) ([718bfd5](https://github.com/hoobio/earmark/commit/718bfd55ac5133af29a66bfc3395bea552b0d330))
+* **deps:** update dependency xunit.v3 to 4.0.3 ([#106](https://github.com/hoobio/earmark/issues/106)) ([28871a0](https://github.com/hoobio/earmark/commit/28871a0fde7a4118a4e927485464b43f9f452756))
+* **deps:** update dotnet monorepo ([#108](https://github.com/hoobio/earmark/issues/108)) ([51588df](https://github.com/hoobio/earmark/commit/51588dfd3134f5c33117572b38271bfcb07ebdb9))
+* **deps:** update dotnet monorepo ([#115](https://github.com/hoobio/earmark/issues/115)) ([abcb993](https://github.com/hoobio/earmark/commit/abcb993dd1d63af86ed1d2448cca859194cdbdb4))
+* **deps:** update dotnet monorepo ([#98](https://github.com/hoobio/earmark/issues/98)) ([0412428](https://github.com/hoobio/earmark/commit/0412428017a2106685ae196e28f44c1d1f7f09f7))
+* **deps:** update softprops/action-gh-release action to v3.1.0 ([#121](https://github.com/hoobio/earmark/issues/121)) ([aecddbe](https://github.com/hoobio/earmark/commit/aecddbe64f95b4fafc4c0fe6379967c37d756b61))
+* **deps:** update xunit-dotnet monorepo ([#114](https://github.com/hoobio/earmark/issues/114)) ([8549494](https://github.com/hoobio/earmark/commit/85494948a4742be9c5e0611c55f47d6e971dff82))
+
+
+### Build System
+
+* move to .NET 11 ([#119](https://github.com/hoobio/earmark/issues/119)) ([e1f502a](https://github.com/hoobio/earmark/commit/e1f502a52135d3a3cd9711514e4346fb1fc427bf))
+
+
+### Continuous Integration
+
+* 👷 run the PR title check on pull_request ([#118](https://github.com/hoobio/earmark/issues/118)) ([628c4d8](https://github.com/hoobio/earmark/commit/628c4d847ae464b966e45c5df80d9ac468961b2f))
+
 ## [2.1.2](https://github.com/hoobio/earmark/compare/v2.1.1...v2.1.2) (2026-10-24)
 
 
